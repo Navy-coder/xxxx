@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#151617">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("xxxx-theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
+  <meta name="description" content="XXXX Redline — демонстрационный сайт детейлинг-студии в Ташкенте">
+  <title>XXXX Redline — детейлинг в Ташкенте</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f5c400'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='700' text-anchor='middle' font-family='Arial' fill='%231c1d1f'%3EX%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top__row">
+    <a class="brand" href="#home" aria-label="XXXX Redline">
+      <span class="brand__name">XXXX</span>
+      <span class="brand__sub">Redline Detailing</span>
+    </a>
+    <nav id="navigation" aria-label="Основная навигация">
+      <a href="#prices" data-i18n="navServices">Цены</a>
+      <a href="#process" data-i18n="navProcess">Как работаем</a>
+      <a href="#works" data-i18n="navWorks">Работы</a>
+      <a href="#about" data-i18n="navAbout">О студии</a>
+      <a href="#contact" data-i18n="navContact">Контакты</a>
+    </nav>
+    <div class="top__tools">
+      <div class="langs" aria-label="Language">
+        <button class="lang active" data-lang="ru" aria-pressed="true">RU</button>
+        <button class="lang" data-lang="uz" aria-pressed="false">UZ</button>
+      </div>
+      <button id="themeBtn" class="theme" type="button" aria-label="Включить светлую тему"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v16" /><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor"/></svg></button>
+      <a class="btn btn--small top__cta" href="#contact" data-i18n="book">Записаться</a>
+      <button id="menuBtn" class="menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <h1 data-i18n="heroTitle">Детейлинг в Ташкенте: полируем, чистим, защищаем</h1>
+        <p class="hero__lead" data-i18n="heroText">Керамика, полировка, химчистка салона, защитная плёнка. Сначала осматриваем машину, потом говорим, что нужно и сколько это стоит.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#contact" data-i18n="book">Записаться</a>
+          <a class="link" href="#prices" data-i18n="priceLink">Смотреть цены</a>
+        </div>
+      </div>
+      <figure class="photo">
+        <img src="https://images.unsplash.com/photo-1494905998402-395d579af36f?auto=format&fit=crop&w=1000&q=80" width="1000" height="667" alt="Тёмный спортивный автомобиль под деревьями">
+        <figcaption class="tag" data-i18n="heroTag">Сначала осмотр</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="tape" aria-hidden="true"></div>
+
+  <section class="section" id="prices" aria-labelledby="prices-title">
+    <div class="wrap">
+      <h2 id="prices-title" data-i18n="servicesTitle">Что делаем и сколько стоит</h2>
+      <div class="job">
+        <div class="job__head">
+          <strong data-i18n="jobHead">Прайс</strong>
+          <span data-i18n="jobNote">Демо-цены. Точную сумму называем после осмотра.</span>
+        </div>
+        <ul class="rows">
+          <li class="row">
+            <img class="row__img" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=240&q=70" width="120" height="120" loading="lazy" alt="">
+            <div class="row__text">
+              <h3 data-i18n="service1">Керамическое покрытие</h3>
+              <p data-i18n="serviceDesc1">Тонкий защитный слой на краске. Цвет глубже, мыть проще.</p>
+            </div>
+            <p class="row__price"><span data-i18n="from">от</span> <b>1 200 000</b> <span data-i18n="currency">сум</span></p>
+          </li>
+          <li class="row">
+            <img class="row__img" src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=240&q=70" width="120" height="120" loading="lazy" alt="">
+            <div class="row__text">
+              <h3 data-i18n="service2">Полировка кузова</h3>
+              <p data-i18n="serviceDesc2">Убираем мелкие царапины и потускнения, возвращаем блеск.</p>
+            </div>
+            <p class="row__price"><span data-i18n="from">от</span> <b>500 000</b> <span data-i18n="currency">сум</span></p>
+          </li>
+          <li class="row">
+            <img class="row__img" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=240&q=70" width="120" height="120" loading="lazy" alt="">
+            <div class="row__text">
+              <h3 data-i18n="service3">Химчистка салона</h3>
+              <p data-i18n="serviceDesc3">Чистим сиденья, потолок, ковры и пластик.</p>
+            </div>
+            <p class="row__price"><span data-i18n="from">от</span> <b>300 000</b> <span data-i18n="currency">сум</span></p>
+          </li>
+          <li class="row">
+            <img class="row__img" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=240&q=70" width="120" height="120" loading="lazy" alt="">
+            <div class="row__text">
+              <h3 data-i18n="service4">Защитная плёнка</h3>
+              <p data-i18n="serviceDesc4">Клеим на капот, бампер и другие места, куда летят камни.</p>
+            </div>
+            <p class="row__price"><span data-i18n="from">от</span> <b>1 500 000</b> <span data-i18n="currency">сум</span></p>
+          </li>
+        </ul>
+      </div>
+      <a class="btn job__btn" href="#contact" data-i18n="cta">Записаться на осмотр</a>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <h2 id="process-title" data-i18n="processTitle">Как проходит работа</h2>
+      <ol class="check">
+        <li><h3 data-i18n="step1">Осмотр</h3><p data-i18n="step1d">Смотрим машину, обсуждаем, что нужно сделать.</p></li>
+        <li><h3 data-i18n="step2">Подготовка</h3><p data-i18n="step2d">Моем, обезжириваем, закрываем всё, что нельзя задеть.</p></li>
+        <li><h3 data-i18n="step3">Работа</h3><p data-i18n="step3d">Мастер делает выбранную услугу.</p></li>
+        <li><h3 data-i18n="step4">Проверка</h3><p data-i18n="step4d">Смотрим результат при разном свете, потом отдаём машину.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <h2 id="works-title" data-i18n="worksTitle">Работы</h2>
+      <p class="lead" data-i18n="worksNote">Здесь будут фото до и после. Пока это заглушки из интернета.</p>
+      <div class="gallery">
+        <figure class="gallery__big">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&q=80" width="1100" height="733" loading="lazy" alt="Автомобиль после полировки (пример)">
+          <figcaption data-i18n="cap">Заглушка: фото из интернета</figcaption>
+        </figure>
+        <figure class="gallery__small">
+          <img src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=800&q=80" width="800" height="533" loading="lazy" alt="Спортивный автомобиль (пример)">
+          <figcaption data-i18n="cap">Заглушка: фото из интернета</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--paper" id="about" aria-labelledby="about-title">
+    <div class="wrap wrap--narrow">
+      <h2 id="about-title" data-i18n="aboutTitle">О студии</h2>
+      <p class="lead" data-i18n="aboutText">XXXX — демонстрационный концепт. Настоящие фото, цены и контакты появятся, когда сайт будет делаться для реальной студии.</p>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact__grid">
+      <div>
+        <h2 id="contact-title" data-i18n="contactTitle">Записаться на осмотр</h2>
+        <p class="lead" data-i18n="contactText">Оставьте имя и телефон. Мы подготовим сообщение для студии.</p>
+        <p class="contact__line" data-i18n="location">Ташкент · адрес-пример</p>
+        <p class="contact__line" data-i18n="hours">Время работы уточняется</p>
+      </div>
+      <form id="contactForm" class="form">
+        <label><span data-i18n="name">Ваше имя</span><input name="name" required autocomplete="name" data-placeholder="placeholder" placeholder="Ваше имя"></label>
+        <label><span data-i18n="phone">Номер телефона</span><input name="phone" required type="tel" autocomplete="tel" data-placeholder="phonePlaceholder" placeholder="+998 90 123 45 67"></label>
+        <label><span data-i18n="serviceSelect">Выберите услугу</span>
+          <select name="service" required>
+            <option value="" data-i18n="serviceSelect">Выберите услугу</option>
+            <option value="1" data-i18n="service1">Керамическое покрытие</option>
+            <option value="2" data-i18n="service2">Полировка кузова</option>
+            <option value="3" data-i18n="service3">Химчистка салона</option>
+            <option value="4" data-i18n="service4">Защитная плёнка</option>
+          </select>
+        </label>
+        <button type="submit" class="btn form__btn" data-i18n="send">Подготовить заявку</button>
+        <p class="form__note" data-i18n="formNote">Демо-форма: после нажатия появится готовое сообщение. Данные никуда не отправляются.</p>
+        <div id="formResult" class="form__result" hidden>
+          <p data-i18n="success"></p>
+          <textarea id="messagePreview" rows="4" readonly></textarea>
+          <button type="button" id="copyBtn" class="btn btn--ghost" data-i18n="copy">Скопировать заявку</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__row">
+    <strong>XXXX Redline</strong>
+    <span data-i18n="demo">Демонстрационный проект. Цены и фото — примеры.</span>
+    <span>© <span id="year"></span></span>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
